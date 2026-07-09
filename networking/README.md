@@ -28,8 +28,7 @@ sudo apt install -y nginx
 sudo systemctl enable nginx
 sudo systemctl start nginx
 
-[Proof of SSH connection](./screenshots/proof-of-ssh.png)
-
+![Proof of SSH connection](./screenshots/proof-of-ssh.png)
 
 ## Result
 
