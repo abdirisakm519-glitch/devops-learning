@@ -24,9 +24,11 @@ I opened port 80 for HTTP and port 22 for SSH (restricted to my IP).
 
 ## Step 4: Installing NGINX
 
+```bash
 sudo apt install -y nginx
 sudo systemctl enable nginx
 sudo systemctl start nginx
+```
 
 ![Proof of SSH connection](./screenshots/proof-of-ssh.png)
 
